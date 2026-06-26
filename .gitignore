@@ -1,0 +1,50 @@
+# Python virtual environment
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Application data
+.spectrum_analyzer/
+*.json
+recorded_data/
+captures/
+
+# Temporary files
+*.tmp
+*.log
+temp/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Qt GUI
+*.qm
